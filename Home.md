@@ -1,1 +1,2 @@
-Index
+# Table of Contents
+### Setup
