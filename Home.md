@@ -1,2 +1,2 @@
 # Table of Contents
-### [Setup](url)
+### [Setup](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/Setup)
