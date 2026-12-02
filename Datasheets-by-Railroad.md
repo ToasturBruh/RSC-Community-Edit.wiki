@@ -1,2 +1,6 @@
+Data in these pages are largely sourced from Steve Llanso's Locobase found at [steamlocomotive.com](https://www.steamlocomotive.com/). This data, by extension, was largely sourced from archival documents from Allen Stanley's _Rail Data Exchange_, as well as other contemporary sources, such as _Locomotive Magazine_. Any guessed or otherwise estimated data will be marked by a warning note (⚠️).
+
+## Data Sheets by Railroad
+
 * [Norfolk & Western](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/Norfolk-&-Western)<br>
 * [Florida East Coast](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/Florida-East-Coast)
