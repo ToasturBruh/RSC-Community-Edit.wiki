@@ -1,1 +1,1 @@
-[Norfolk & Western](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/Baldwin-Locomotive-Works)
+[Norfolk & Western](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/Norfolk-&-Western)
