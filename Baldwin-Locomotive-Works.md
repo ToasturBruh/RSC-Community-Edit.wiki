@@ -1,1 +1,1 @@
-[S1a 0-8-0]()
+[S1a 0-8-0](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/S1a-0%E2%80%908%E2%80%900)
