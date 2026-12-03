@@ -3,6 +3,14 @@ _An unknown FEC 4-6-2 makes its way over the Long Key Viaduct on the Flagler Ext
 
 These were the second batch in a series of light 4-6-2s ordered by the Florida East Coast. The first batch (1907) can be found [here](url), and the second (1920) can be found [here](url). These were different in that they introduced superheaters, which would become the standard for the later order, as well as retroactively being applied to the earlier engines. The locomotives in this order were numbered 98-136, leading to the railfan class name of "Class 98," due to the first member of the order. The first batch was completed by ALCo-Schenectady and delivered in July 1911, the second in August 1913, and the final in January 1917.
 
+![Front view of FEC 125](https://i.imgur.com/D1aml1V.png)
+
+_Front-facing view of Florida East Coast #125, close to its as-built <br> condition in 1920 (RRMoPA General Negative Collection)._
+
+![alt](https://i.imgur.com/kkqxHkR.jpeg)
+
+_Side view of the same engine, at the same time (RRMoPA General Negative Collection)._
+
 These locomotives were built with and carried Fox-Patent tender trucks throughout their working lives and well into preservation, setting them and the 1907 engines apart from the later 1920 order. According to the builder's photo of engine #130, the 1911 engines were uniquely built with piston tails, a feature they lost throughout their working careers. Engines were painted black with planished iron boiler jacketing and whitewall tyres, and were later painted all black.
 
 After the destruction of the Overseas Railway in the mid-1930s, the FEC found itself with a surplus of engines, and in an effort to downsize, sold off many of their light pacifics to various railroads around the Southeast,
