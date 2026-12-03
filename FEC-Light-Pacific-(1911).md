@@ -18,3 +18,29 @@ The Georgia Northern received 130 in 1934,
 The Atlanta & St. Andrews Bay received 131 in 1934,
 
 and the Savannah & Atlanta received 136 in 1936, renumbering it 752.
+
+## Config-Specific Information
+
+General Info | -
+-|-
+Weight on Drivers | 126500 lb.
+Tractive Effort | 28314 lb.
+FoA | 4.47
+Driver Diameter | 68"
+Driver Axles | 3
+Gearing Ratio | 1/1
+Compressors | 2
+Boiler Pressure | 180 PSI
+Cylinder Dimensions (DxS) | 22" x 26"
+Cylinder Count | 2
+Cutoff Min/Max | 0.15/0.85
+Heating Surface | 2551 sqft.
+Evaporative Surface | pending
+Tube Surface Area | pending
+IHP Efficiency | 2
+
+
+Boiler Info | -
+-|-
+Boiler Pressure | 180 PSI
+Label | Data
