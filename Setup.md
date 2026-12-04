@@ -6,7 +6,7 @@
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/da77ac48-dd7a-4135-aecc-bdbecb6a44ef" />
 
 
-## Section 1 - Config
+# Section 1 - Config
 We'll start with the configuration file of your locomotive - the most important part, from top to bottom.
 If you're unsure where to get this information you can start at https://www.steamlocomotive.com/
 
@@ -52,3 +52,17 @@ Now, we'll go over the variables, starting with
 
 **PStages** - This is your particle table. It can be as long or as tall as you want, the higher the table is, the lower the burn quality. Left is lowest velocity (closed throttle) and right is the highest (full throttle).
 <img width="1197" height="165" alt="image" src="https://github.com/user-attachments/assets/fe9b6ff7-64e3-421f-b19e-2f4fe4686fe2" />
+
+
+## We'll skip some of the basic sound variables for now as those are fairly self-explanatory.
+
+**SequentialBarks** - if this is on, all of your slow-speed quarter barks will play in the order they appear - otherwise it's random order.
+
+**SoundLevel** and **EchoLevel** - controls the distance at which your exhaust close-up and distant sound can be heard. EchoLevel should be higher than SoundLevel.
+
+**QuarterSounds** - a table of single barks used at slow speed.
+
+**ChuffLoops** - a table of your looping sounds to be played at specific wheel RPMs
+
+**LoopThresholds** - the RPM threshold of your loops defined in ChuffLoops (see above). The length (no. of entries) should equal that of your ChuffLoops table.
+
