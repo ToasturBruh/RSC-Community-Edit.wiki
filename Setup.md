@@ -1,1 +1,54 @@
-# This will be a tutorial at some point.
+# Tutorial is work in progress
+
+## Foreword
+**T**his tutorial assumes you already have a built locomotive and understand the basics of Garry's Mod, it will not go in-depth on how to assemble one from scratch.
+
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/da77ac48-dd7a-4135-aecc-bdbecb6a44ef" />
+
+
+## Section 1 - Config
+We'll start with the configuration file of your locomotive - the most important part, from top to bottom.
+If you're unsure where to get this information you can start at https://www.steamlocomotive.com/
+
+
+You'll start with one config file inside of your install, an N&W S1a 0-8-0, we'll create a duplicate and rename it.
+
+<img width="469" height="55" alt="image" src="https://github.com/user-attachments/assets/d375febc-ebf3-48ab-ba49-30e483fc1d6b" />
+
+
+Start by changing the file path located at the top and clicking "Save As" at the top right. Ensure your file path is machine readable, no spaces and all lowercase.
+<img width="633" height="249" alt="image" src="https://github.com/user-attachments/assets/3d6eb154-f283-4e51-9461-a770bfe6b463" />
+
+Now, we'll go over the variables, starting with
+
+**Name** - this is the full legal of your locomotive and will display on the chip's name when completed.
+
+**Weight** - this is your weight on **__DRIVING AXLES__**, do not include the full weight.
+
+**FoA** - Factor of adhesion, determines the slip point. Slipping point is determined by (1 / FoA) * Weight (see above).
+
+**Diameter** - Wheel diameter. Make sure this is correct otherwise your exhaust sounds will be out of sync.
+
+**Axles** - How many **DRIVING** axles your locomotive has.
+
+**GearingRatio** - This is unused currently, but it will be used for geared locomotives such as a Shay.
+
+**NumCompressors** - How many compressors you have. For every dual stage compressor add 1. For every single stage compressor add 0.5. Charge rate is 2 PSI * NumCompressors
+
+**BoilerMaxPSI** - Maximum operating boiler pressure, anything over this number will pop the safety valves.
+
+**PistonDiameter** - Diameter or "bore" of your piston.
+
+**PistonStroke** - Stroke or "length" of your piston.
+
+**CylinderCount** - How many high pressure cylinders you have. Do not include compounding cylinders as they don't demand any extra steam and tractive effort number should already account for them.
+
+**CutoffMax / CutoffMin** - maximum and minimum of your curoff percentage.
+
+**HeatingSurfaceArea** - Total heating surface of your firebox AND tubes in square feet.
+
+**IHP_Efficiency** - How much indicated horsepower (IHP) you get per square foot of heating surface area.
+
+
+**PStages** - This is your particle table. It can be as long or as tall as you want, the higher the table is, the lower the burn quality. Left is lowest velocity (closed throttle) and right is the highest (full throttle).
+<img width="1197" height="165" alt="image" src="https://github.com/user-attachments/assets/fe9b6ff7-64e3-421f-b19e-2f4fe4686fe2" />
