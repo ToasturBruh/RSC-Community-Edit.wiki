@@ -2,9 +2,20 @@
 
 ## Prologue - Installation
 
-First, [download the .zip file from the main page](https://github.com/ToasturBruh/RSC-Community-Edit/archive/refs/heads/main.zip).
+First, download the .zip file from the main page.
 
-<img width="470" height="229" alt="image" src="https://github.com/user-attachments/assets/eaac202c-4156-4957-b9ef-fb07813a9c67" />
+<img width="787" height="377" alt="image" src="https://github.com/user-attachments/assets/087fa7f4-5361-4055-8514-32396745f9de" />
+
+***
+Then navigate to ...\GarrysMod\garrysmod\data\expression2
+
+<img width="609" height="379" alt="image" src="https://github.com/user-attachments/assets/bc3ffbbf-66f5-4103-a078-9a2fa8d1f1ae" />
+
+<img width="711" height="85" alt="image" src="https://github.com/user-attachments/assets/486a770a-cf9d-4566-9e00-0cb4c40f710c" />
+
+Finally, open the .zip file you downloaded and drag the "rsc_community_edit" folder into your "expression2" folder.
+
+<img width="1111" height="299" alt="image" src="https://github.com/user-attachments/assets/e704b925-5952-4e62-a52d-bfba77e623f3" />
 
 
 ## Foreword
@@ -72,4 +83,3 @@ Now, we'll go over the variables, starting with
 **ChuffLoops** - a table of your looping sounds to be played at specific wheel RPMs
 
 **LoopThresholds** - the RPM threshold of your loops defined in ChuffLoops (see above). The length (no. of entries) should equal that of your ChuffLoops table.
-
