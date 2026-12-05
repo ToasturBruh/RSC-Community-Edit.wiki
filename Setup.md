@@ -1,5 +1,12 @@
 # Tutorial is work in progress
 
+## Prologue - Installation
+
+First, [download the .zip file from the main page](https://github.com/ToasturBruh/RSC-Community-Edit/archive/refs/heads/main.zip).
+
+<img width="470" height="229" alt="image" src="https://github.com/user-attachments/assets/eaac202c-4156-4957-b9ef-fb07813a9c67" />
+
+
 ## Foreword
 **T**his tutorial assumes you already have a built locomotive and understand the basics of Garry's Mod, it will not go in-depth on how to assemble one from scratch.
 
