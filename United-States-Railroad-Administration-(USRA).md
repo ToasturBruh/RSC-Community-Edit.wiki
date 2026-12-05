@@ -21,18 +21,18 @@ The USRA's Standard fleet consisted of 1,870 steam locomotives and 100,000 piece
 
 The USRA produced the following standard steam locomotives:
 
-* [0-6-0](url)
-* [0-8-0](url)
-* [2-8-2A](url)
-* [2-8-2B](url)
-* [2-10-2A](url)
-* [2-10-2B](url)
-* [4-6-2A](url)
-* [4-6-2B](url)
-* [4-8-2A](url)
-* [4-8-2B](url)
-* [2-6-6-2](url)
-* [2-8-8-2](url)
+* [0-6-0](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-0%E2%80%906%E2%80%900)
+* [0-8-0](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-0%E2%80%908%E2%80%900)
+* [2-8-2A](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-Light-Mikado)
+* [2-8-2B](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-Heavy-Mikado)
+* [2-10-2A](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-Light-Santa-Fe)
+* [2-10-2B](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-Heavy-Santa-Fe)
+* [4-6-2A](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-Light-Pacific)
+* [4-6-2B](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-Heavy-Pacific)
+* [4-8-2A](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-Light-Mountain)
+* [4-8-2B](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-Heavy-Mountain)
+* [2-6-6-2](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-2%E2%80%906%E2%80%906%E2%80%902)
+* [2-8-8-2](https://github.com/ToasturBruh/RSC-Community-Edit/wiki/USRA-2%E2%80%908%E2%80%908%E2%80%902)
 
 The first USRA standard locomotive built and released was Baltimore & Ohio #4500, turned out in just 20 days by the Baldwin Locomotive Works, finished on July 4th, 1918. 4500 is now preserved at the B&O Railroad Museum, now known as the National Museum of Railroad History & Innovation.
 
