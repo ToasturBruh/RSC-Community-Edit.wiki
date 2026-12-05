@@ -36,4 +36,8 @@ The USRA produced the following standard steam locomotives:
 
 The first USRA standard locomotive built and released was Baltimore & Ohio #4500, turned out in just 20 days by the Baldwin Locomotive Works, finished on July 4th, 1918. 4500 is now preserved at the B&O Railroad Museum, now known as the National Museum of Railroad History & Innovation.
 
-USRA locomotives were turned out in black, with "U. S." on tender sides in large block lettering. The railroad the locomotives would be assigned to would be painted on the tender's coal bunker sides. Though many builders photos depict these locomotives as having whitewalls as-built, this could be something done for the sake of better definition for photos.
+USRA locomotives were turned out in black, with "U. S." on tender sides in large block lettering. The railroad the locomotives would be assigned to would be painted on the tender's coal bunker sides. Though many builders photos depict these locomotives as having whitewalls as-built, this could be something done for the sake of better definition for photos. It could also be that locomotive tyres were left unpainted, as these are a very disposable part.
+
+![Builder's photo of CB&Q 6306, a 2-10-2](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Flive.staticflickr.com%2F7548%2F27043632443_5c1c01e28f_b.jpg&f=1&nofb=1&ipt=cfbfdc8088cca51af9226455f4fdd056f97f61cb3fe41df175cc3549945b364b&ipo=images)
+
+![alt](https://www.steamlocomotive.com/whyte/2-10-2/USA/photos/ba1109-laws2.jpg)
